@@ -9,7 +9,7 @@ export function initialFX() {
   const bg =
     getComputedStyle(document.documentElement)
       .getPropertyValue("--bg-deep")
-      .trim() || "#edf0ee";
+      .trim() || "#eef2f7";
   gsap.to("body", {
     backgroundColor: bg,
     duration: 0.5,
@@ -19,8 +19,8 @@ export function initialFX() {
     clearProps: "backgroundColor",
   });
 
-  // Character reveal on the eyebrow + name.
-  const heroText = new SplitText([".landing-eyebrow", ".landing-name"], {
+  // Character reveal on the name.
+  const heroText = new SplitText(".landing-name", {
     type: "chars,lines",
     linesClass: "split-line",
   });

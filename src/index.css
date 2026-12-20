@@ -1,32 +1,34 @@
-@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,400..500&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,400..500&family=Public+Sans:wght@400;500;600&display=swap");
 
 :root {
-  /* ── Type ── One serif for reading, one mono for anything measured. ── */
+  /* ── Type ── Newsreader for reading, Public Sans for labels and numbers. ── */
   --font: "Newsreader", "Iowan Old Style", "Palatino Linotype", serif;
   --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif; /* name kept: used for small labels; now a sans */
   --track-tighter: -0.02em;
   --track-tight: -0.012em;
   --track-normal: 0em;
   --track-eyebrow: 0.06em;
 
   /* ── Color ── paper + ink, one signal color for verified numbers. (--accentColor / --backgroundColor kept: referenced across app + JS) */
-  --accentColor: #1e5f63;
-  --backgroundColor: #edf0ee;
-  --accent: #1e5f63;
-  --accent-strong: #2e7a80;
-  --accent-deep: #123f42;
-  --bg: #edf0ee;
-  --bg-deep: #e5e9e6;
-  --text: #14181a;
-  --text-2: #454c4e;
-  --text-3: #7a8285;
-  --surface: rgba(20, 24, 26, 0.035);
-  --surface-2: rgba(20, 24, 26, 0.06);
-  --border: rgba(20, 24, 26, 0.12);
-  --border-2: rgba(20, 24, 26, 0.22);
-  --ink-rgb: 20, 24, 26;
-  --scrim-rgb: 237, 240, 238;
+  --accentColor: #3b5ba9;
+  --backgroundColor: #eef2f7;
+  --accent: #3b5ba9;
+  --accent-strong: #5474c2;
+  --accent-deep: #27407e;
+  --band: #c9d7f0;
+  --data: #d9a21b;
+  --bg: #eef2f7;
+  --bg-deep: #e4eaf2;
+  --text: #1a2233;
+  --text-2: #444e63;
+  --text-3: #6b7589;
+  --surface: rgba(26, 34, 51, 0.035);
+  --surface-2: rgba(26, 34, 51, 0.06);
+  --border: rgba(26, 34, 51, 0.12);
+  --border-2: rgba(26, 34, 51, 0.22);
+  --ink-rgb: 26, 34, 51;
+  --scrim-rgb: 238, 242, 247;
 
   /* ── Radius ── flat instrument-panel edges; pill kept only for tags/dots. ── */
   --r-sm: 3px;
@@ -69,22 +71,24 @@
    Toggled via [data-theme] on <html>; set by ThemeToggle in Navbar. ── */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --accentColor: #4fb8be;
-  --backgroundColor: #12171a;
-  --accent: #4fb8be;
-  --accent-strong: #6fd0d5;
-  --accent-deep: #1e5f63;
-  --bg: #12171a;
-  --bg-deep: #0c1012;
-  --text: #e7ecea;
-  --text-2: #a9b2b1;
-  --text-3: #74807e;
-  --surface: rgba(231, 236, 234, 0.045);
-  --surface-2: rgba(231, 236, 234, 0.07);
-  --border: rgba(231, 236, 234, 0.12);
-  --border-2: rgba(231, 236, 234, 0.22);
-  --ink-rgb: 231, 236, 234;
-  --scrim-rgb: 12, 16, 18;
+  --accentColor: #8fa8e6;
+  --backgroundColor: #111827;
+  --accent: #8fa8e6;
+  --accent-strong: #aabdf0;
+  --accent-deep: #3b5ba9;
+  --band: rgba(143, 168, 230, 0.22);
+  --data: #f0bb3a;
+  --bg: #111827;
+  --bg-deep: #0b101c;
+  --text: #e8edf6;
+  --text-2: #aab3c5;
+  --text-3: #7683a0;
+  --surface: rgba(232, 237, 246, 0.045);
+  --surface-2: rgba(232, 237, 246, 0.07);
+  --border: rgba(232, 237, 246, 0.12);
+  --border-2: rgba(232, 237, 246, 0.22);
+  --ink-rgb: 232, 237, 246;
+  --scrim-rgb: 11, 16, 28;
 }
 
 h1,
@@ -98,7 +102,7 @@ h6 {
 }
 
 ::selection {
-  background-color: rgba(30, 95, 99, 0.18);
+  background-color: rgba(59, 91, 169, 0.18);
   color: var(--text);
 }
 

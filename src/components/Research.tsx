@@ -121,9 +121,12 @@ const Research = () => {
                 }. Open on GitHub`}
               >
                 <span className="research-repo">{lib.repo}</span>
+                <span className="oss-bar" aria-hidden="true">
+                  <span style={{ width: `${(lib.count / libraries[0].count) * 100}%` }} />
+                </span>
+                <span className="oss-count">{lib.count}</span>
                 <span className="oss-card-stats">
-                  {lib.count} merged
-                  {lib.stars ? ` · ${lib.stars.toLocaleString()}★` : ""}
+                  {lib.stars ? `${lib.stars.toLocaleString()} stars` : ""}
                 </span>
               </a>
             ))}
