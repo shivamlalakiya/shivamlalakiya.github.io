@@ -6,6 +6,7 @@ import Landing from "./Landing";
 import Navbar from "./Navbar";
 import Research from "./Research";
 import RankExplainer from "./RankExplainer";
+import DonorLifecycle from "./DonorLifecycle";
 import Work from "./Work";
 
 const TechStack = lazy(() => import("./TechStack"));
@@ -43,6 +44,7 @@ const MainContainer = () => {
             )}
             <Research />
             <RankExplainer />
+            <DonorLifecycle />
             <Contact />
           </div>
         </div>
