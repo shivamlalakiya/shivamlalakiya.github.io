@@ -11,24 +11,24 @@
   --track-eyebrow: 0.06em;
 
   /* ── Color ── paper + ink, one signal color for verified numbers. (--accentColor / --backgroundColor kept: referenced across app + JS) */
-  --accentColor: #3b5ba9;
-  --backgroundColor: #eef2f7;
-  --accent: #3b5ba9;
-  --accent-strong: #5474c2;
-  --accent-deep: #27407e;
-  --band: #c9d7f0;
-  --data: #d9a21b;
-  --bg: #eef2f7;
-  --bg-deep: #e4eaf2;
-  --text: #1a2233;
-  --text-2: #444e63;
-  --text-3: #6b7589;
-  --surface: rgba(26, 34, 51, 0.035);
-  --surface-2: rgba(26, 34, 51, 0.06);
-  --border: rgba(26, 34, 51, 0.12);
-  --border-2: rgba(26, 34, 51, 0.22);
-  --ink-rgb: 26, 34, 51;
-  --scrim-rgb: 238, 242, 247;
+  --accentColor: #8a220f;
+  --backgroundColor: #f3b63f;
+  --accent: #8a220f;
+  --accent-strong: #b8361c;
+  --accent-deep: #6e1c0c;
+  --band: #e9852e;
+  --data: #3d0e0e;
+  --bg: #f3b63f;
+  --bg-deep: #efad33;
+  --text: #3d0e0e;
+  --text-2: #5a2216;
+  --text-3: #6f3a1e;
+  --surface: rgba(61, 14, 14, 0.05);
+  --surface-2: rgba(61, 14, 14, 0.08);
+  --border: rgba(61, 14, 14, 0.18);
+  --border-2: rgba(61, 14, 14, 0.3);
+  --ink-rgb: 61, 14, 14;
+  --scrim-rgb: 243, 182, 63;
 
   /* ── Radius ── flat instrument-panel edges; pill kept only for tags/dots. ── */
   --r-sm: 3px;
@@ -71,24 +71,24 @@
    Toggled via [data-theme] on <html>; set by ThemeToggle in Navbar. ── */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --accentColor: #8fa8e6;
-  --backgroundColor: #111827;
-  --accent: #8fa8e6;
-  --accent-strong: #aabdf0;
-  --accent-deep: #3b5ba9;
-  --band: rgba(143, 168, 230, 0.22);
-  --data: #f0bb3a;
-  --bg: #111827;
-  --bg-deep: #0b101c;
-  --text: #e8edf6;
-  --text-2: #aab3c5;
-  --text-3: #7683a0;
-  --surface: rgba(232, 237, 246, 0.045);
-  --surface-2: rgba(232, 237, 246, 0.07);
-  --border: rgba(232, 237, 246, 0.12);
-  --border-2: rgba(232, 237, 246, 0.22);
-  --ink-rgb: 232, 237, 246;
-  --scrim-rgb: 11, 16, 28;
+  --accentColor: #f3b63f;
+  --backgroundColor: #2b0b0a;
+  --accent: #f3b63f;
+  --accent-strong: #f7c964;
+  --accent-deep: #9e2a14;
+  --band: rgba(233, 133, 46, 0.38);
+  --data: #f3b63f;
+  --bg: #2b0b0a;
+  --bg-deep: #220807;
+  --text: #f7dca3;
+  --text-2: #e2b97a;
+  --text-3: #c4955e;
+  --surface: rgba(247, 220, 163, 0.05);
+  --surface-2: rgba(247, 220, 163, 0.08);
+  --border: rgba(247, 220, 163, 0.16);
+  --border-2: rgba(247, 220, 163, 0.28);
+  --ink-rgb: 247, 220, 163;
+  --scrim-rgb: 34, 8, 7;
 }
 
 h1,
@@ -102,7 +102,7 @@ h6 {
 }
 
 ::selection {
-  background-color: rgba(59, 91, 169, 0.18);
+  background-color: rgba(158, 42, 20, 0.18);
   color: var(--text);
 }
 

@@ -9,7 +9,7 @@ export function initialFX() {
   const bg =
     getComputedStyle(document.documentElement)
       .getPropertyValue("--bg-deep")
-      .trim() || "#eef2f7";
+      .trim() || "#f3b63f";
   gsap.to("body", {
     backgroundColor: bg,
     duration: 0.5,

@@ -41,7 +41,7 @@ const Research = () => {
 
       <div className="section-hero">
         <h2 className="section-headline">
-          Research that made it into production.
+          A level is not a rank.
         </h2>
         {active === OPEN_SOURCE ? (
           <p className="section-subhead">
@@ -51,9 +51,10 @@ const Research = () => {
           </p>
         ) : (
           <p className="section-subhead">
-            {publications.length} publications across AI systems, conformal
-            prediction, observability, and fundraising analytics — spanning
-            IEEE conferences, peer-reviewed journals, and arXiv preprints.
+            That is the title of my newest paper: an audit of how 10
+            conformal-prediction libraries turn a confidence level into a rank.{" "}
+            {publications.length} publications in all, on donor analytics,
+            observability and enterprise AI agents.
           </p>
         )}
       </div>

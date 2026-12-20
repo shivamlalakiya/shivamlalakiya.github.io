@@ -7,7 +7,7 @@ const Career = () => {
       <div className="career-container">
         <div className="section-mark"><span>Career</span></div>
         <h2>
-          {experiences.length} roles, one thread turning data into decisions.
+          From pathology images at Invicro to donor forecasts at WashU.
         </h2>
         <div className="career-info">
           <div className="career-timeline">

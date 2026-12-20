@@ -30,13 +30,13 @@ const About = () => {
 
       <div className="section-hero">
         <h2 className="section-headline">
-          Building with a forecaster's patience and an engineer's
-          follow-through.
+          I forecast cash flow for WashU's Grateful Patient Program and
+          build the pipelines that feed those forecasts.
         </h2>
         <p className="section-subhead">
-          I like problems where the data is messy and the stakes are real —
-          production pipelines that don't buckle under load, and forecasts
-          stakeholders can actually plan around.
+          The forecasts go into board-level planning. I also turn out 50+
+          reports a month, and cut one multi-hour manual workflow to under
+          five minutes.
         </p>
       </div>
 
