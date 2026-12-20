@@ -4,7 +4,7 @@ import Contact from "./Contact";
 import Landing from "./Landing";
 import Navbar from "./Navbar";
 import Research from "./Research";
-import RankExplainer from "./RankExplainer";
+import Explainers from "./Explainers";
 import Work from "./Work";
 import TechStack from "./TechStack";
 
@@ -21,7 +21,7 @@ const MainContainer = () => {
             <Work />
             <TechStack />
             <Research />
-            <RankExplainer />
+            <Explainers />
             <Contact />
           </div>
         </div>
