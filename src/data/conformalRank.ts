@@ -19,7 +19,7 @@ export type RankModel = {
 
 // Deterministic "residuals" so the picture is stable between renders.
 export const calibrationScores = (n: number) =>
-  Array.from({ length: n }, (_, i) => +(0.15 + Math.abs(Math.sin(i * 12.9898 + 4.1) * 43758.5453) % 1).toFixed(2));
+  Array.from({ length: n }, (_, i) => 0.15 + (Math.abs(Math.sin(i * 12.9898 + 4.1) * 43758.5453) % 1));
 
 export function rankModel(n: number, level: number): RankModel {
   const scores = calibrationScores(n);

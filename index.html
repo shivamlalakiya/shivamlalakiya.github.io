@@ -62,7 +62,7 @@
       var href = a.getAttribute('href');
       var name = href.indexOf('mailto:') === 0 ? 'contact_email'
         : /\.pdf$/i.test(href) ? 'resume_download'
-        : a.closest('#research') ? 'paper_open'
+        : a.closest('#research') && !a.closest('.oss-card, .research-own-project') ? 'paper_open'
         : a.host && a.host !== location.host ? 'outbound_click' : null;
       if (!name) return;
       var section = a.closest('[id]');

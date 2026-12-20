@@ -12,14 +12,20 @@ const Explainers = () => {
   const [active, setActive] = useState(0);
   const { Component } = EXPLAINERS[active];
   const switcher = (
-    <div className="ex-switch" role="tablist" aria-label="Choose an explainer">
+    <div className="ex-switch" role="group" aria-label="Choose an explainer">
       {EXPLAINERS.map((e, i) => (
         <button
           key={e.label}
-          role="tab"
-          aria-selected={i === active}
+          aria-pressed={i === active}
+          data-explainer={i}
           className={i === active ? "ex-switch-active" : ""}
-          onClick={() => setActive(i)}
+          onClick={() => {
+            setActive(i);
+            // The switcher remounts with the explainer; keep keyboard focus on it.
+            requestAnimationFrame(() =>
+              document.querySelector<HTMLElement>(`[data-explainer="${i}"]`)?.focus()
+            );
+          }}
           data-cursor="disable"
         >
           {e.label}

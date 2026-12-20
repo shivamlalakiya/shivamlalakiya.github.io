@@ -103,15 +103,15 @@ const DonorLifecycle = ({ switcher }: { switcher?: ReactNode }) => {
         </p>
       </div>
 
-      <div className="explainer-steps" role="tablist" aria-label="Walkthrough steps">
+      <div className="explainer-steps" role="group" aria-label="Walkthrough steps">
         {STEPS.map((st, i) => (
-          <button key={st.title} role="tab" aria-selected={step === i}
+          <button key={st.title} aria-pressed={step === i}
             className={`explainer-step ${step === i ? "explainer-step-active" : ""}`}
             onClick={() => go(i)} data-cursor="disable">
             <span>{i + 1}</span> {st.title}
           </button>
         ))}
-        <button role="tab" aria-selected={step === null}
+        <button aria-pressed={step === null}
           className={`explainer-step ${step === null ? "explainer-step-active" : ""}`}
           onClick={() => setStep(null)} data-cursor="disable">
           Explore
