@@ -8,11 +8,11 @@ const Work = () => {
         <div className="section-mark"><span>Work</span></div>
         <div className="section-hero">
           <h2 className="section-headline">
-            Selected projects.
+            From Quora duplicate questions to a Kafka-to-Snowflake pipeline.
           </h2>
           <p className="section-subhead">
-            {projects.length} projects spanning NLP, time series, data engineering, and
-            full-stack builds — the range behind the résumé bullets.
+            {projects.length} projects in NLP, time series, data engineering and
+            full-stack web.
           </p>
         </div>
 
