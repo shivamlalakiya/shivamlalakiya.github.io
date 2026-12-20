@@ -34,8 +34,9 @@
 
 .landing-photo {
   display: block;
-  width: 88px;
-  height: 110px;
+  width: clamp(150px, 15vw, 240px);
+  height: auto;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: top center;
   border-radius: var(--r-lg);
