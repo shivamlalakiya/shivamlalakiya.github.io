@@ -85,6 +85,13 @@
   color: var(--text-3);
 }
 
+.research-title-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
 .research-item-body h4 {
   font-family: var(--font-serif);
   font-weight: 500;
