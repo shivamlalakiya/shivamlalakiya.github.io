@@ -1,0 +1,229 @@
+/* Prototype styles for RankExplainer and ForecastEvidence. Tokens only, so a palette swap carries over. */
+.explainer {
+  padding: clamp(60px, 8vw, 100px) 0;
+  margin: auto;
+}.explainer-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+.explainer-step {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-2);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  padding: 7px 14px;
+  cursor: pointer;
+  transition: border-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.explainer-step span {
+  color: var(--text-3);
+  margin-right: 4px;
+}
+.explainer-step:hover {
+  border-color: var(--border-2);
+  color: var(--text);
+}
+.explainer-step-active {
+  border-color: var(--accent);
+  color: var(--text);
+  background: var(--surface);
+}
+.explainer-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+.explainer-figure {
+  margin: 0;
+}
+.explainer-figure svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.explainer-figure figcaption {
+  margin-top: 12px;
+  min-height: 4.8em;
+  max-width: 62ch;
+  color: var(--text-2);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.ex-rail {
+  stroke: var(--border-2);
+}
+.ex-tile {
+  fill: var(--surface-2);
+  stroke: var(--border-2);
+  stroke-width: 1;
+  transition: transform 0.9s var(--ease), fill var(--dur) var(--ease);
+}
+.ex-tile-k {
+  fill: var(--accent);
+  stroke: var(--accent-deep);
+}
+.ex-tile-naive {
+  fill: var(--data);
+  stroke: var(--data);
+}
+.ex-inf rect {
+  fill: none;
+  stroke: var(--border-2);
+  stroke-dasharray: 3 4;
+  transition: stroke var(--dur) var(--ease);
+}
+.ex-inf text {
+  fill: var(--text-3);
+  font-size: 18px;
+}
+.ex-inf-on rect {
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+.ex-inf-on text {
+  fill: var(--accent);
+}
+.ex-mark,
+.ex-axis {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.ex-mark-k {
+  fill: var(--accent);
+  font-weight: 600;
+}
+.ex-mark-naive {
+  fill: var(--text-2);
+}
+.ex-axis {
+  fill: var(--text-3);
+}
+.ex-control {
+  display: block;
+  margin-bottom: 20px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-2);
+}
+.ex-control b {
+  color: var(--text);
+  font-weight: 600;
+  margin-left: 4px;
+}
+.ex-control input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  accent-color: var(--accent);
+}
+.ex-readout {
+  margin: 8px 0 20px;
+  border-top: 1px solid var(--border);
+}
+.ex-readout div {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.ex-readout dt {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-3);
+}
+.ex-readout dd {
+  margin: 4px 0 0;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.ex-readout dd small {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-2);
+  margin-left: 6px;
+}
+.ex-readout .ex-k {
+  color: var(--accent);
+}
+.ex-readout .ex-naive {
+  color: var(--data);
+}
+
+/* Evidence drawer, shared by both prototypes. */
+.evidence {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+.evidence summary {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text);
+  cursor: pointer;
+  padding: 6px 0;
+}
+.evidence p {
+  margin: 8px 0 0;
+}
+.evidence b {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-3);
+  margin-right: 4px;
+}
+.evidence a {
+  color: var(--accent);
+}
+.evidence-fan {
+  margin-top: 14px;
+  max-width: 52ch;
+}
+.ev-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 56px;
+  margin: 10px 0 18px;
+}
+.ev-bars span {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+}
+.ev-bars i {
+  display: block;
+  width: 100%;
+  min-height: 1px;
+  background: var(--accent);
+  border-radius: 2px 2px 0 0;
+}
+.ev-bars em {
+  position: absolute;
+  bottom: -16px;
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-3);
+}
+@media only screen and (max-width: 900px) {
+  .explainer-body {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ex-tile {
+    transition: none;
+  }
+}

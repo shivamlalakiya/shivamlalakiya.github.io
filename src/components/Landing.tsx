@@ -7,6 +7,7 @@ import { setHeroScroll, setAllTimeline } from "./utils/GsapScroll";
 import { initialFX } from "./utils/initialFX";
 import SocialIcons from "./SocialIcons";
 import FanChart from "./FanChart";
+import ForecastEvidence from "./ForecastEvidence";
 
 // Background-removed cutout (transparent WebP) generated from the headshot.
 const HERO_PHOTO = "/images/profile.webp";
@@ -52,6 +53,7 @@ const Landing = () => {
 
           <div className="landing-chart">
             <FanChart />
+            <ForecastEvidence />
           </div>
         </div>
       </div>
