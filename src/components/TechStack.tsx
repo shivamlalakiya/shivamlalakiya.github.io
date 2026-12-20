@@ -2,10 +2,12 @@ import "./styles/TechStack.css";
 
 // Grouped by what the tool is for in my work, not by logo.
 const groups = [
-  { use: "Modeling", tools: ["Python", "PyTorch", "TensorFlow", "scikit-learn", "pandas"] },
-  { use: "Data", tools: ["SQL", "Snowflake", "Airflow"] },
-  { use: "Shipping", tools: ["AWS", "Docker"] },
-  { use: "Web", tools: ["React", "TypeScript"] },
+  { use: "Languages", tools: ["Python", "SQL (T-SQL)", "R", "TypeScript", "Shell", "Java", "MATLAB"] },
+  { use: "Forecasting and ML", tools: ["ARIMA", "LSTM", "Prophet", "Propensity models", "Conformal prediction", "Computer vision", "PyTorch", "TensorFlow", "scikit-learn", "pandas"] },
+  { use: "LLMs and NLP", tools: ["Transformers (BERT)", "RAG", "LangGraph", "MCP", "Agents"] },
+  { use: "Data engineering", tools: ["ETL", "Airflow", "dbt", "Kafka", "Snowflake", "SQL Server", "SQL Server Agent", "REST APIs"] },
+  { use: "Shipping", tools: ["AWS", "Docker", "Git", "CI/CD"] },
+  { use: "Platforms and BI", tools: ["Salesforce", "Tableau", "Power BI", "React", "Next.js"] },
 ];
 
 const TechStack = () => (
