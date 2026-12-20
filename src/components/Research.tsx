@@ -4,7 +4,7 @@ import "./styles/Research.css";
 import { publications, type PublicationType } from "../data/publications";
 import { mergedPRs, philanthroPy } from "../data/opensource";
 
-const FILTERS: PublicationType[] = ["Conference", "Journal", "Book", "Preprint"];
+const FILTERS: PublicationType[] = ["Conference", "Journal", "Book", "Preprint", "Article"];
 const OPEN_SOURCE = "Open Source" as const;
 type View = PublicationType | "All" | typeof OPEN_SOURCE;
 
@@ -41,7 +41,7 @@ const Research = () => {
 
       <div className="section-hero">
         <h2 className="section-headline">
-          Research that made it into production.
+          {publications.length} papers, from donor forecasts to conformal prediction.
         </h2>
         {active === OPEN_SOURCE ? (
           <p className="section-subhead">
@@ -51,9 +51,10 @@ const Research = () => {
           </p>
         ) : (
           <p className="section-subhead">
-            {publications.length} publications across AI systems, observability,
-            and fundraising analytics — spanning IEEE conferences and
-            peer-reviewed journals.
+            The newest audits how 10 conformal-prediction libraries turn a
+            confidence level into a rank. There is a walk-through of it below.
+            The rest cover donor analytics, observability and enterprise AI
+            agents.
           </p>
         )}
       </div>
@@ -121,9 +122,12 @@ const Research = () => {
                 }. Open on GitHub`}
               >
                 <span className="research-repo">{lib.repo}</span>
+                <span className="oss-bar" aria-hidden="true">
+                  <span style={{ width: `${(lib.count / libraries[0].count) * 100}%` }} />
+                </span>
+                <span className="oss-count">{lib.count}</span>
                 <span className="oss-card-stats">
-                  {lib.count} merged
-                  {lib.stars ? ` · ${lib.stars.toLocaleString()}★` : ""}
+                  {lib.stars ? `${lib.stars.toLocaleString()} stars` : ""}
                 </span>
               </a>
             ))}

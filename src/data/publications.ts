@@ -1,4 +1,4 @@
-export type PublicationType = "Conference" | "Journal" | "Preprint" | "Book";
+export type PublicationType = "Conference" | "Journal" | "Preprint" | "Book" | "Article";
 
 export type PublicationItem = {
   title: string;
@@ -11,6 +11,37 @@ export type PublicationItem = {
 };
 
 export const publications: PublicationItem[] = [
+  {
+    title:
+      "A Level Is Not a Rank: An Empirical Audit of Quantile-to-Index Conversion in 10 Released Conformal-Prediction Libraries",
+    authors: "S. Lalakiya",
+    venue: "arXiv (cs.SE)",
+    year: 2026,
+    type: "Preprint",
+    description:
+      "Audits 39 level-to-rank conversion sites across 10 conformal-prediction packages, finding wrong-rank coverage loss and silent finite returns below the feasibility floor; 6 of 19 upstream fixes merged.",
+    link: "https://arxiv.org/abs/2611.23329",
+  },
+  {
+    title: "Does a Donor Model Beat the List You'd Make Yourself?",
+    authors: "S. Lalakiya",
+    venue: "aysra Insights",
+    year: 2026,
+    type: "Article",
+    description:
+      "Out-of-time test of PhilanthroPy against rule-based lists on four public datasets: KDD Cup 1998, DonorsChoose, PSID, and Karlan and List.",
+    link: "https://www.aysra.com/shivam-donor-model-insights",
+  },
+  {
+    title: "The Check Your Donor Score Has Probably Never Had",
+    authors: "S. Lalakiya",
+    venue: "Apra Connections",
+    year: 2026,
+    type: "Article",
+    description:
+      "A five-step check for whether a donor score is measuring what fundraisers think it measures. Published by Apra, the prospect development association.",
+    link: "https://connections.aprahome.org/Articles/the-check-your-donor-score-has-probably-never-had",
+  },
   {
     title:
       "Auxiliary-Table Timing, Not Splitter Choice, Dominates Leakage in Donor Propensity Models: Evidence from Synthetic and Real Fundraising Panels",
@@ -85,8 +116,7 @@ export const publications: PublicationItem[] = [
     year: 2025,
     type: "Journal",
     description: "A hybrid LSTM-ARIMA model for nonprofit financial forecasting.",
-    link:
-      "https://www.researchgate.net/publication/395818697_Hybrid_LSTM-ARIMA_modeling_for_accurate_financial_forecasting_in_nonprofit_fundraising",
+    link: "https://doi.org/10.30574/ijsra.2025.16.1.2090",
   },
   {
     title:
