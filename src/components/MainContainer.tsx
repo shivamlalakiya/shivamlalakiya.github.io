@@ -1,4 +1,3 @@
-import { lazy, Suspense, useEffect, useState } from "react";
 import About from "./About";
 import Career from "./Career";
 import Contact from "./Contact";
@@ -6,25 +5,9 @@ import Landing from "./Landing";
 import Navbar from "./Navbar";
 import Research from "./Research";
 import Work from "./Work";
-
-const TechStack = lazy(() => import("./TechStack"));
+import TechStack from "./TechStack";
 
 const MainContainer = () => {
-  const [isDesktopView, setIsDesktopView] = useState<boolean>(
-    window.innerWidth > 1024
-  );
-
-  useEffect(() => {
-    const resizeHandler = () => {
-      setIsDesktopView(window.innerWidth > 1024);
-    };
-    resizeHandler();
-    window.addEventListener("resize", resizeHandler);
-    return () => {
-      window.removeEventListener("resize", resizeHandler);
-    };
-  }, [isDesktopView]);
-
   return (
     <div className="container-main">
       <Navbar />
@@ -35,11 +18,7 @@ const MainContainer = () => {
             <About />
             <Career />
             <Work />
-            {isDesktopView && (
-              <Suspense fallback={<div>Loading....</div>}>
-                <TechStack />
-              </Suspense>
-            )}
+            <TechStack />
             <Research />
             <Contact />
           </div>

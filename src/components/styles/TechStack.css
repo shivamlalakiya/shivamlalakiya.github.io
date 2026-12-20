@@ -1,0 +1,39 @@
+.techstack {
+  padding: clamp(60px, 8vw, 100px) 0;
+  margin: auto;
+}
+
+.stack-list {
+  margin: 40px 0 0;
+}
+
+.stack-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.3fr) 1fr;
+  gap: 20px;
+  padding: 18px 0;
+  border-top: 1px solid var(--border);
+}
+
+.stack-row:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.stack-row dt {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--text-3);
+}
+
+.stack-row dd {
+  margin: 0;
+  font-size: 19px;
+  color: var(--text);
+}
+
+@media only screen and (max-width: 600px) {
+  .stack-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
