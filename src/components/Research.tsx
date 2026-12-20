@@ -163,7 +163,15 @@ const Research = () => {
                 <span className="research-year">{pub.year}</span>
               </div>
               <div className="research-item-body">
-                <h4>{pub.title}</h4>
+                <h4>
+                  {pub.paper ? (
+                    <a className="research-title-link" href={`/research/${pub.paper.slug}/`} data-cursor="disable">
+                      {pub.title}
+                    </a>
+                  ) : (
+                    pub.title
+                  )}
+                </h4>
                 <p className="research-authors">
                   {pub.authors.split(", ").map((author, i, arr) => (
                     <span key={author}>
