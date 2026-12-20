@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import "./styles/Explainer.css";
 import { DONORS, GIFT, STATES, TRANSITION, filter, nextGift } from "../data/donorHmm";
 import { publications } from "../data/publications";
@@ -57,7 +57,7 @@ const edgePath = (i: number, j: number) => {
   return { d: `M${sx},${sy} Q${cx},${cy} ${ex},${ey}`, lx: (sx + 2 * cx + ex) / 4 - uy * 10, ly: (sy + 2 * cy + ey) / 4 + ux * 10 };
 };
 
-const DonorLifecycle = () => {
+const DonorLifecycle = ({ switcher }: { switcher?: ReactNode }) => {
   const [donor, setDonor] = useState("Steady");
   const [gifts, setGifts] = useState(DONORS.Steady);
   const [t, setT] = useState(0);
@@ -95,6 +95,7 @@ const DonorLifecycle = () => {
   return (
     <div className="explainer section-container" id="lifecycle">
       <div className="section-mark"><span>Explainer</span></div>
+      {switcher}
       <div className="section-hero">
         <h2 className="section-headline">You never see a lapsed donor. You infer one.</h2>
         <p className="section-subhead">

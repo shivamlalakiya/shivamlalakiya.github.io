@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import "./styles/Explainer.css";
 import { rankModel, type RankModel } from "../data/conformalRank";
 import { publications } from "../data/publications";
@@ -37,7 +37,7 @@ const STEPS: Step[] = [
 
 const W = 680, H = 230, L = 18, R = 70, BASE = 170, TOP = 34;
 
-const RankExplainer = () => {
+const RankExplainer = ({ switcher }: { switcher?: ReactNode }) => {
   const [n, setN] = useState(20);
   const [level, setLevel] = useState(0.9);
   const [step, setStep] = useState<number | null>(0);
@@ -68,6 +68,7 @@ const RankExplainer = () => {
   return (
     <div className="explainer section-container" id="explainer">
       <div className="section-mark"><span>Explainer</span></div>
+      {switcher}
       <div className="section-hero">
         <h2 className="section-headline">A level is not a rank.</h2>
         <p className="section-subhead">

@@ -343,3 +343,28 @@
     transition: none;
   }
 }
+
+/* Explainers switcher */
+.ex-switch {
+  display: flex;
+  gap: 24px;
+  margin: -6px 0 26px;
+}
+.ex-switch button {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 4px 0 6px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--text-3);
+  cursor: pointer;
+  transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.ex-switch button:hover {
+  color: var(--text);
+}
+.ex-switch .ex-switch-active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
