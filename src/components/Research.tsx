@@ -4,7 +4,7 @@ import "./styles/Research.css";
 import { publications, type PublicationType } from "../data/publications";
 import { mergedPRs, philanthroPy } from "../data/opensource";
 
-const FILTERS: PublicationType[] = ["Conference", "Journal", "Book", "Preprint"];
+const FILTERS: PublicationType[] = ["Conference", "Journal", "Book", "Preprint", "Article"];
 const OPEN_SOURCE = "Open Source" as const;
 type View = PublicationType | "All" | typeof OPEN_SOURCE;
 
