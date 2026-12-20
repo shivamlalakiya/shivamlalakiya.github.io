@@ -50,7 +50,7 @@ const FanChart = () => (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-hidden="true">
       {[0, yMax / 2, yMax].map((v) => (
         <g key={v}>
-          <line className="fan-grid" x1={L} x2={W - R} y1={y(v)} y2={y(v)} />
+          {v === 0 && <line className="fan-grid" x1={L} x2={W - R} y1={y(v)} y2={y(v)} />}
           <text className="fan-tick" x={L - 8} y={y(v) + 4} textAnchor="end">{Math.round(v)}</text>
         </g>
       ))}
@@ -60,7 +60,7 @@ const FanChart = () => (
       <path className="fan-band" d={bandPath} />
       <path className="fan-mid" d={midPath} />
       <path className="fan-line" d={obsPath} pathLength={1} />
-      {observed.map((v, i) => (i % 2 === 0 || i === anchor) && <circle key={i} className="fan-dot" cx={x(i)} cy={y(v)} r={4.5} />)}
+      {observed.map((v, i) => (i % 2 === 0 || i === anchor) && <circle key={i} className="fan-dot" cx={x(i)} cy={y(v)} r={3.5} />)}
       <line className="fan-now" x1={x(anchor)} x2={x(anchor)} y1={T} y2={H - B} />
     </svg>
     <figcaption>
