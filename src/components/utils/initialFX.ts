@@ -21,7 +21,8 @@ export function initialFX() {
 
   // Character reveal on the name.
   const heroText = new SplitText(".landing-name", {
-    type: "chars,lines",
+    // words first so the browser can only break between words, never inside a name
+    type: "words,chars,lines",
     linesClass: "split-line",
   });
   gsap.fromTo(
