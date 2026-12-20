@@ -7,7 +7,7 @@ const Career = () => {
       <div className="career-container">
         <div className="section-mark"><span>Career</span></div>
         <h2>
-          From pathology images at Invicro to donor forecasts at WashU.
+          From research labs to donor forecasts at WashU.
         </h2>
         <div className="career-info">
           <div className="career-timeline">

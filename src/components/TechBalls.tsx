@@ -26,7 +26,15 @@ const imageUrls = [
   "/images/tech/react.webp",
   "/images/tech/typescript.webp",
 ];
-const textures = imageUrls.map((url) => textureLoader.load(url));
+// Logos are square text tiles; wrapped once they stretch around the whole ball.
+// Three copies around the equator keep each label about a third of the way round.
+const textures = imageUrls.map((url) => {
+  const t = textureLoader.load(url);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = THREE.RepeatWrapping;
+  t.repeat.x = 3;
+  return t;
+});
 
 const sphereGeometry = new THREE.SphereGeometry(1, 28, 28);
 
@@ -91,7 +99,8 @@ function SphereGeo({
         scale={scale}
         geometry={sphereGeometry}
         material={material}
-        rotation={[0.3, 1, 1]}
+        // Texture center sits on +x; turn it to face the camera on +z.
+        rotation={[0, -Math.PI / 2, 0]}
       />
     </RigidBody>
   );
@@ -163,11 +172,11 @@ const TechBalls = () => {
         new THREE.MeshPhysicalMaterial({
           map: texture,
           // Neutral tint keeps the logo colors but softens them against the near-white page.
-          color: "#d6d9df",
+          color: "#eceef2",
           emissive: "#ffffff",
           emissiveMap: texture,
           emissiveIntensity: 0.15,
-          metalness: 0.5,
+          metalness: 0,
           roughness: 1,
           clearcoat: 0.1,
         })
