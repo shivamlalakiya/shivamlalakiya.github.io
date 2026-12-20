@@ -39,8 +39,9 @@
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: top center;
-  border-radius: var(--r-lg);
-  background: var(--band);
+  /* Cutout portrait: no box, and the cropped shoulders fade into the page. */
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
   margin-bottom: 28px;
 }
 
