@@ -48,7 +48,7 @@ const Landing = () => {
               </div>
               <div className="landing-stat">
                 <span className="landing-stat-value">{publications.length}</span>
-                <span className="landing-stat-label">Peer-reviewed publications</span>
+                <span className="landing-stat-label">Publications &amp; preprints</span>
               </div>
               <div className="landing-stat">
                 <span className="landing-stat-value">{mergedPRs.length}</span>

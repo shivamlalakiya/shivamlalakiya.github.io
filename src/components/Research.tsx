@@ -51,9 +51,9 @@ const Research = () => {
           </p>
         ) : (
           <p className="section-subhead">
-            {publications.length} publications across AI systems, observability,
-            and fundraising analytics — spanning IEEE conferences and
-            peer-reviewed journals.
+            {publications.length} publications across AI systems, conformal
+            prediction, observability, and fundraising analytics — spanning
+            IEEE conferences, peer-reviewed journals, and arXiv preprints.
           </p>
         )}
       </div>
