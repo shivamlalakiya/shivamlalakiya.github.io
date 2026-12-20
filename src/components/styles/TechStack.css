@@ -3,6 +3,13 @@
   margin: auto;
 }
 
+.tech-balls {
+  position: relative;
+  width: 100%;
+  height: min(70vh, 640px);
+  margin-top: 20px;
+}
+
 .stack-list {
   margin: 40px 0 0;
 }

@@ -1,4 +1,9 @@
+import { lazy, Suspense, useEffect, useState } from "react";
 import "./styles/TechStack.css";
+
+// The 3D balls are decoration for wide screens; the list below carries the content everywhere.
+const TechBalls = lazy(() => import("./TechBalls"));
+const wide = () => window.innerWidth > 1024;
 
 // Grouped by what the tool is for in my work, not by logo.
 const groups = [
@@ -10,10 +15,23 @@ const groups = [
   { use: "Platforms and BI", tools: ["Salesforce", "Tableau", "Power BI", "React", "Next.js"] },
 ];
 
-const TechStack = () => (
+const TechStack = () => {
+  const [showBalls, setShowBalls] = useState(wide);
+  useEffect(() => {
+    const onResize = () => setShowBalls(wide());
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+
+  return (
   <div className="techstack section-container" id="stack">
     <div className="section-mark"><span>Stack</span></div>
     <h2 className="section-headline">What I reach for.</h2>
+    {showBalls && (
+      <Suspense fallback={null}>
+        <TechBalls />
+      </Suspense>
+    )}
     <dl className="stack-list">
       {groups.map((g) => (
         <div className="stack-row" key={g.use}>
@@ -23,6 +41,7 @@ const TechStack = () => (
       ))}
     </dl>
   </div>
-);
+  );
+};
 
 export default TechStack;
