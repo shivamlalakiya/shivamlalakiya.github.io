@@ -6,14 +6,13 @@ import { publications } from "../data/publications";
 import { setHeroScroll, setAllTimeline } from "./utils/GsapScroll";
 import { initialFX } from "./utils/initialFX";
 import SocialIcons from "./SocialIcons";
+import FanChart from "./FanChart";
+import ForecastEvidence from "./ForecastEvidence";
 
 // Background-removed cutout (transparent WebP) generated from the headshot.
 const HERO_PHOTO = "/images/profile.webp";
 
 const Landing = () => {
-  const [firstName, ...rest] = profile.name.split(" ");
-  const lastName = rest.join(" ");
-
   useEffect(() => {
     // No loader anymore: reveal the page on mount and wire up scroll.
     const raf = requestAnimationFrame(() => {
@@ -31,36 +30,6 @@ const Landing = () => {
       <div className="landing-container">
         <div className="landing-grid">
           <div className="landing-text">
-            <h2 className="landing-eyebrow">Hello! I'm</h2>
-            <h1 className="landing-name">
-              {firstName}
-              <br />
-              <span>{lastName}</span>
-            </h1>
-            <h3 className="landing-role">
-              Data Scientist <span>·</span> Software Developer
-            </h3>
-
-            <div className="landing-stats">
-              <div className="landing-stat">
-                <span className="landing-stat-value">5+</span>
-                <span className="landing-stat-label">Years building ML systems</span>
-              </div>
-              <div className="landing-stat">
-                <span className="landing-stat-value">{publications.length}</span>
-                <span className="landing-stat-label">Peer-reviewed publications</span>
-              </div>
-              <div className="landing-stat">
-                <span className="landing-stat-value">{mergedPRs.length}</span>
-                <span className="landing-stat-label">Merged PRs in open source</span>
-              </div>
-            </div>
-
-            <SocialIcons />
-          </div>
-
-          <div className="landing-photo-wrap">
-            <div className="landing-photo-glow"></div>
             <img
               className="landing-photo"
               src={HERO_PHOTO}
@@ -70,6 +39,21 @@ const Landing = () => {
               fetchPriority="high"
               decoding="async"
             />
+            <h1 className="landing-name">{profile.name}</h1>
+            <p className="landing-pitch">
+              I build forecasting models that say how sure they are, and the data pipelines
+              that keep them honest in production.
+            </p>
+            <p className="landing-facts">
+              {publications.length} publications and preprints. {mergedPRs.length} merged pull requests in open source.
+              5+ years shipping ML systems.
+            </p>
+            <SocialIcons />
+          </div>
+
+          <div className="landing-chart">
+            <FanChart />
+            <ForecastEvidence />
           </div>
         </div>
       </div>

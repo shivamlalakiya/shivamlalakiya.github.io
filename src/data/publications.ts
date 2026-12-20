@@ -13,6 +13,17 @@ export type PublicationItem = {
 export const publications: PublicationItem[] = [
   {
     title:
+      "A Level Is Not a Rank: An Empirical Audit of Quantile-to-Index Conversion in 10 Released Conformal-Prediction Libraries",
+    authors: "S. Lalakiya",
+    venue: "arXiv (cs.SE)",
+    year: 2026,
+    type: "Preprint",
+    description:
+      "Audits 39 level-to-rank conversion sites across 10 conformal-prediction packages, finding wrong-rank coverage loss and silent finite returns below the feasibility floor; 6 of 19 upstream fixes merged.",
+    link: "https://arxiv.org/abs/2611.23329",
+  },
+  {
+    title:
       "Auxiliary-Table Timing, Not Splitter Choice, Dominates Leakage in Donor Propensity Models: Evidence from Synthetic and Real Fundraising Panels",
     authors: "S. Lalakiya",
     venue: "Zenodo",

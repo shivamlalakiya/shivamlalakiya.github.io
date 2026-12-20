@@ -19,7 +19,7 @@ export function setHeroScroll() {
         },
       })
       .to(".landing-container", { opacity: 0, y: "18%", duration: 1 }, 0)
-      .to(".landing-photo-wrap", { y: "-6%", scale: 1.04, duration: 1 }, 0);
+      .to(".landing-chart", { y: "-6%", duration: 1 }, 0);
   }
 
   // Reveal the About statement as it scrolls into view.
